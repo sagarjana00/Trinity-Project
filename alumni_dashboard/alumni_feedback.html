@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Feedback - Nexus</title>
+  <link rel="stylesheet" href="../css/alumni_feedback.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">NEXUS</div>
+    <nav>
+      <a href="alumni_dashboard.html">Home</a>
+      <a href="alumni_students.html">Students</a>
+      <a href="alumni_opportunity.html">Post Opportunity</a>
+      <a href="alumni_mentorship.html">Mentorship</a>
+      <a href="alumni_feedback.html">Feedback</a>
+    </nav>
+    <input type="text" class="search-bar" placeholder="Search..." />
+  </header>
+
+  <main class="main-section">
+    <h1>Student Feedback</h1>
+
+    <!-- Positive Feedback -->
+    <section class="card">
+      <h2>Positive Comments</h2>
+      <ul>
+        <li>“Thank you for helping me crack my first interview!” - <strong>Ravi</strong></li>
+        <li>“Your guidance really helped me build my confidence.” - <strong>Shreya</strong></li>
+        <li>“Loved your mentorship sessions!” - <strong>Arun</strong></li>
+      </ul>
+    </section>
+
+    <!-- Constructive Feedback -->
+    <section class="card">
+      <h2>Suggestions for Improvement</h2>
+      <ul>
+        <li>“Would love more frequent sessions.” - <strong>Neha</strong></li>
+        <li>“It would be great if sessions had recordings.” - <strong>Karan</strong></li>
+      </ul>
+    </section>
+
+    <!-- Respond to Feedback -->
+    <section class="card">
+      <h2>Reply to Students</h2>
+      <form>
+        <textarea placeholder="Write your response..." rows="4"></textarea><br />
+        <button onclick="showPopup()" class="popup-button"  type="submit">Send Response</button>
+      </form>
+    </section>
+    <div id="popup" class="popup">Sent</div>
+  </main>
+  <script src="/js/pop_up.js"></script>
+</body>
+</html>

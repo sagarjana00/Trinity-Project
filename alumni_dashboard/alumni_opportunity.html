@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Post Opportunity - Nexus</title>
+  <link rel="stylesheet" href="../css/alumni_post_opportunity.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">NEXUS</div>
+    <nav>
+      <a href="alumni_dashboard.html">Home</a>
+      <a href="alumni_students.html">Students</a>
+      <a href="alumni_opportunity.html">Post Opportunity</a>
+      <a href="alumni_mentorship.html">Mentorship</a>
+      <a href="alumni_feedback.html">Feedback</a>
+    </nav>
+    <input type="text" class="search-bar" placeholder="Search..." />
+  </header>
+
+  <main class="main-section">
+    <h1>Post a New Opportunity</h1>
+    <form class="opportunity-form">
+      <label for="title">Opportunity Title:</label>
+      <input type="text" id="title" name="title" placeholder="e.g., Web Dev Internship" required />
+
+      <label for="type">Type:</label>
+      <select id="type" name="type" required>
+        <option value="">Select</option>
+        <option value="internship">Internship</option>
+        <option value="job">Job</option>
+        <option value="workshop">Workshop</option>
+        <option value="event">Event</option>
+      </select>
+
+      <label for="desc">Description:</label>
+      <textarea id="desc" name="desc" placeholder="Write a short description..." rows="4" required></textarea>
+
+      <label for="link">Application Link (Optional):</label>
+      <input type="url" id="link" name="link" placeholder="https://example.com" />
+
+      <button onclick="showPopup()" class="popup-button" type="submit">Submit Opportunity</button>
+    </form>
+    <div id="popup" class="popup">Submitted</div>
+  </main>
+  <script src="/js/pop_up.js"></script>
+</body>
+</html>

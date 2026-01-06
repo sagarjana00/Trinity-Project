@@ -1,0 +1,188 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Montserrat', sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  background: #f0f4fb;
+  background-image: url('/landing_page/image/loginbg.jpg');
+  background-size: cover;
+  z-index: -1;
+}
+
+/* Default Background Overlay (used on index page) */
+/* .background-overlay {
+  background-image: url('/landing_page/image/loginbg.jpg');
+  background-size: cover;
+  background-position: center;
+  filter: brightness(0.5);
+  position: fixed;
+  top: 0;
+  left: z-index: -1;0;
+  height: 100%;
+  width: 100%;
+  
+} */
+
+
+.hit-highlight {
+  color: #ffcc00;
+  font-weight: 700;
+  background: linear-gradient(45deg, #ffcc00, #ffe680);
+  padding: 5px 10px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #ffcc00aa;
+}
+
+
+/* Page Heading (used on index.html) */
+.page-heading {
+  text-align: center;
+  padding: 60px 20px 30px;
+  color: #ffffff;
+  text-shadow: 0 3px 6px rgba(0, 0, 0, 0.6);
+  font-size: 1.6rem;
+}
+.page-heading h1 {
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.5;
+  max-width: 900px;
+  margin: auto;
+  color: #cedab0;
+}
+.page-heading span {
+  color: #2392ed;
+}
+.fade-in-delay strong{
+  color: #f4f7eb;
+}
+/* Hero Wrapper */
+.hero-wrapper {
+  position: absolute;
+  bottom: 180px;
+  left: 25%;
+  right: 25%;
+}
+
+/* Hero Section Content */
+.form-container.hero {
+  background: linear-gradient(135deg, #2c97ef, #f0ffff);
+}
+
+/* Form Container (shared between homepage + login) */
+.form-container {
+  background: linear-gradient(135deg, #2c97ef, #f0ffff);
+  padding: 40px 50px;
+  border-radius: 16px;
+  box-shadow: 0 15px 45px rgba(142, 13, 13, 0.25);
+  width: 100%;
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+.form-container:hover {
+  transform: scale(1.03);
+}
+.form-container h2 {
+  font-size: 2rem;
+  color: #0d456d;
+  margin-bottom: 20px;
+}
+
+/* Form Elements */
+.form-container input {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+.form-container button {
+  width: 100%;
+  padding: 12px;
+  background-color: #0077b6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+.form-container button:hover {
+  background-color: #005b8a;
+}
+.form-container a {
+  display: block;
+  margin-top: 15px;
+  text-decoration: none;
+  color: #003049;
+  font-size: 14px;
+}
+.form-container a:hover {
+  text-decoration: underline;
+}
+
+
+
+
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+  animation: fadeIn 5s ease;
+}
+
+.fade-in-delay {
+  animation: fadeIn 2.5s ease;
+}
+
+.slide-down {
+  animation: slideDown 1.2s ease;
+}
+.btn-link {
+  display: inline-block;
+  width: 100%;
+  padding: 12px;
+  background-color: #0077b6;
+  color: white;
+  text-align: center;
+  border-radius: 8px;
+  font-size: 16px;
+  text-decoration: none;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 119, 182, 0.3);
+}
+
+.btn-link:hover {
+  background-color: #005b8a;
+}
+
+
+
+
+
+
+
+
+

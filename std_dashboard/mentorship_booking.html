@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mentorship Booking - Nexus</title>
+  <link rel="stylesheet" href="/css/mentorship_booking.css" />
+</head>
+<body>
+  <!--  Header  -->
+  <header>
+    <div class="logo">NEXUS</div>
+    <nav>
+      <a href="student_dashboard.html">Dashboard</a>
+      <a href="project_collaboration.html">Projects</a>
+      <a href="pitch_portal.html">Pitch Portal</a>
+      <a href="chat.html">Chat</a>
+    </nav>
+  </header>
+
+  <!--  Main Section  -->
+  <main class="container">
+    <h1>Book a Mentorship Session</h1>
+    <form class="booking-form">
+      <!-- Student Name -->
+      <label for="studentName">Your Name</label>
+      <input type="text" id="studentName" placeholder="Enter your full name" required />
+
+      <!-- Email -->
+      <label for="studentEmail">Email</label>
+      <input type="email" id="studentEmail" placeholder="Enter your email" required />
+
+      <!-- Choose Domain -->
+      <label for="domain">Mentorship Domain</label>
+      <select id="domain" required>
+        <option value="">Select a domain</option>
+        <option value="career">Career Guidance</option>
+        <option value="placement">Placement Preparation</option>
+        <option value="technical">Technical Skills</option>
+        <option value="startup">Startup/Entrepreneurship</option>
+      </select>
+
+      <!-- Preferred Mentor -->
+      <label for="mentor">Preferred Mentor (optional)</label>
+      <input type="text" id="mentor" placeholder="e.g. Rakesh Sharma (Google)" />
+
+      <!-- Date -->
+      <label for="date">Preferred Date</label>
+      <input type="date" id="date" required />
+
+      <!-- Message -->
+      <label for="message">What do you expect from this session?</label>
+      <textarea id="message" rows="4" placeholder="Write a short note..." required></textarea>
+
+      <!-- Submit -->
+      <button onclick="showPopup()" class="popup-button" type="submit">Book Now</button>
+    </form>
+    <div id="popup" class="popup">Booked</div>
+  </main>
+ <script src="/js/pop_up.js"></script> 
+</body>
+</html>

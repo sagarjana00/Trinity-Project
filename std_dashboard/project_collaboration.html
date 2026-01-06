@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Project Collaboration - Nexus</title>
+  <link rel="stylesheet" href="/css/project_collaboration.css" />
+</head>
+<body>
+  <!--  Header  -->
+  <header>
+    <div class="logo">NEXUS</div>
+    <nav>
+      <a href="student_dashboard.html">Dashboard</a>
+      <a href="mentorship_booking.html">Mentorship</a>
+      <a href="pitch_portal.html">Pitch Portal</a>
+      <a href="chat.html">Chat</a>
+    </nav>
+  </header>
+
+  <!--  Main Section  -->
+  <main class="container">
+    <h1>Explore & Collaborate on Projects</h1>
+    
+    <!-- Button to create a new project -->
+    <div class="create-btn">
+      <a href="#" class="create-project">+ Create New Project</a>
+    </div>
+
+    <!-- Example of Project Cards -->
+    <div class="project-grid">
+
+      <!-- Project 1 -->
+      <div class="project-card">
+        <h2>Smart Health Monitoring System</h2>
+        <p><strong>Domain:</strong> IoT, Healthcare</p>
+        <p>A wearable IoT system to continuously monitor patient vitals and alert doctors in real-time.</p>
+        <p><strong>Team:</strong> Anjali, Rohit, Karan</p>
+        <button onclick="showPopup()" class="popup-button" >Apply to Join</button>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card">
+        <h2>Campus Connect App</h2>
+        <p><strong>Domain:</strong> Web Development</p>
+        <p>An internal communication platform for students and teachers with announcements, events, and messaging.</p>
+        <p><strong>Team:</strong> Simran, Deepak</p>
+        <button onclick="showPopup()" class="popup-button" >Apply to Join</button>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card">
+        <h2>AI Resume Builder</h2>
+        <p><strong>Domain:</strong> AI, ML</p>
+        <p>Automatically generates tailored resumes for job seekers based on job descriptions using NLP.</p>
+        <p><strong>Team:</strong> Neha, Yash</p>
+        <button onclick="showPopup()" class="popup-button" >Apply to Join</button>
+      </div>
+
+    </div>
+    <div id="popup" class="popup">Applied successfully</div>
+
+  </main>
+  <script src="/js/pop_up.js"></script>
+</body>
+</html>

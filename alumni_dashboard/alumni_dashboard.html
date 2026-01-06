@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Alumni Dashboard - Nexus</title>
+
+  <!-- Link to external CSS -->
+  <link rel="stylesheet" href="../css/alumni_dashboard.css" />
+</head>
+<body>
+  <!--Header Section -->
+  <header>
+    <div class="logo">NEXUS</div>
+
+    <!-- Navigation Links -->
+    <nav>
+      <a href="alumni_dashboard.html">Home</a>
+      <a href="alumni_students.html">Students</a>
+      <a href="alumni_opportunity.html">Post Opportunity</a>
+      <a href="alumni_mentorship.html">Mentorship</a>
+      <a href="alumni_feedback.html">Feedback</a>
+    </nav>
+
+    <input type="text" class="search-bar" placeholder="Search students, batches..." />
+  </header>
+
+  <!--Main Dashboard Content  -->
+  <main class="dashboard">
+    
+    <!-- Left Sidebar-->
+    <aside class="sidebar">
+      <img src="../alumni_dashboard/girlprofile.jpg" alt="Profile Picture" class="profile-pic"/>
+      <h2>Priya Mehta</h2>
+      <p>Software Engineer – Google</p>
+      <a href="#">My Mentorships</a>
+      <br><br>
+      <a href="#">My Announcements</a>
+    </aside>
+
+    <!-- Center Content-->
+    <section class="main-content">
+      <!-- Mentor Requests -->
+      <div class="card">
+        <h3>Mentorship Requests</h3>
+        <p><strong>Ayush Singh</strong><br/>Wants guidance on placement preparation.</p>
+        <button>Accept</button>
+        <button>Decline</button>
+      </div>
+
+      <!-- Project Join Requests -->
+      <div class="card">
+        <h3>Collaboration Requests</h3>
+        <p><strong>AI Resume Analyzer Project</strong><br/>Looking for alumni with ML experience.</p>
+        <button>Join</button>
+      </div>
+
+      <!-- Post Opportunity -->
+      <div class="card">
+        <h3>Post a New Opportunity</h3>
+        <p>Share internships, jobs, or events with students.</p>
+        <button>Post Now</button>
+      </div>
+    </section>
+
+    <!--Stories / Feedback  -->
+    <aside class="stories">
+      <h3>Student Feedback</h3>
+      <ul>
+        <li>"Got a great internship thanks to Nexus!"</li>
+        <li>"The alumni mentorship was amazing!"</li>
+        <li>"Collaborated on an ML project, learned a lot!"</li>
+      </ul>
+    </aside>
+  </main>
+</body>
+</html>

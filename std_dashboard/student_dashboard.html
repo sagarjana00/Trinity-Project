@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Dashboard - Nexus</title>
+  <link rel="stylesheet" href="/css/student_dashboard.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">NEXUS</div>
+    <nav>
+      <a href="student_dashboard.html">Home</a>
+      <a href="project_collaboration.html">Collaborate</a>
+      <a href="pitch_portal.html">Pitch</a>
+      <a href="chat.html">Chat</a>
+      <a href="mentorship_booking.html">Book Mentor</a>
+    </nav>
+    <input type="text" placeholder="Search alumni, projects..." class="search-bar"/>
+  </header>
+
+  <main class="dashboard">
+    <!-- Left Sidebar -->
+    <aside class="sidebar">
+      <img src="../std_dashboard/profilepic.jpg" alt="Profile Picture" class="profile-pic"/>
+      <h2>Ayush Singh</h2>
+      <p>B.Tech CSE – First Year</p>
+      <a href="#">My Projects</a>
+      <a href="#">My Connections</a>
+    </aside>
+
+    <!-- Main Content -->
+    <section class="main-content">
+      <!-- Recommended Alumni -->
+      <div class="card">
+        <h3>Recommended Alumni</h3>
+        <div class="alumni">
+          <div>
+            <strong>Priya Mehta</strong><br/>
+            Software Engineer at Google<br/>
+            Department: CSE<br/>
+            <button>Pitch</button>
+            <button>Connect</button>
+          </div>
+          <div>
+            <strong>Rohit Sharma</strong><br/>
+            Product Manager at Microsoft<br/>
+            Department: ECE<br/>
+            <button>Pitch</button>
+            <button>Connect</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chat Section -->
+      <div class="card">
+        <h3>Start Chat with Alumni</h3>
+        <p>Chat with Priya</p>
+        <button > Open Chat </button>
+      </div>
+
+      <!-- Collaborate -->
+      <div class="card">
+        <h3>Collaborate on Projects</h3>
+        <p><strong>AI Resume Analyzer</strong><br/>Need a mentor for backend + ML</p>
+        <button>View Project</button>
+      </div>
+    </section>
+
+    <!-- Right Sidebar -->
+    <aside class="stories">
+      <h3>Alumni Stories</h3>
+      <ul>
+
+        <li><strong>Ankit Roy</strong>A proud alumnus, Ankit Roy (CSE '15), founded his own tech startup specializing in AI-driven solutions, now serving clients across the globe, showcasing the institute's impact on fostering innovation. </li>
+        <li><strong>Madhavi Sharma</strong>Madhavi Sharma (ECE '12), now a senior engineer at a leading global tech firm, credits her success to the practical skills and hands-on learning she gained at Haldia Institute of Technology.</li>
+        <li><strong>Rajesh Kumar</strong> Alumnus Rajesh Kumar (ME '09) established an NGO focused on providing vocational training for underprivileged youth, using his engineering background to bridge education gaps in rural areas.</li>
+        <li><strong>Dr. Sandeep Ghosh </strong> Dr. Sandeep Ghosh (IT '08), now a renowned researcher at a prestigious university, recently published groundbreaking work in cybersecurity, highlighting the institute’s strong foundation in research and development.</li>
+        
+      </ul>
+    </aside>
+  </main>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pitch Portal - Nexus</title>
+  <link rel="stylesheet" href="/css/pitch_portal.css" />
+</head>
+<body>
+  <!--  Header  -->
+  <header>
+    <div class="logo">NEXUS</div>
+    <nav>
+      <a href="student_dashboard.html">Dashboard</a>
+      <a href="project_collaboration.html">Projects</a>
+      <a href="mentorship_booking.html">Mentorship</a>
+      <a href="chat.html">Chat</a>
+    </nav>
+  </header>
+
+  <!--  Main Section  -->
+  <main class="container">
+    <h1>Pitch Your Idea</h1>
+
+    <div class="pitch-form-wrapper">
+      <form class="pitch-form">
+        <!-- Pitch Title -->
+        <label for="title">Pitch Title</label>
+        <input type="text" id="title" placeholder="Give your idea a catchy title" required />
+
+        <!-- Domain -->
+        <label for="domain">Domain</label>
+        <select id="domain" required>
+          <option value="">Choose a category</option>
+          <option value="ai">AI/ML</option>
+          <option value="web">Web App</option>
+          <option value="iot">IoT</option>
+          <option value="finance">Finance/FinTech</option>
+          <option value="social">Social Innovation</option>
+        </select>
+
+        <!-- Description -->
+        <label for="description">Idea Description</label>
+        <textarea id="description" rows="6" placeholder="Describe your startup idea..." required></textarea>
+
+        <!-- Founder Info -->
+        <label for="founder">Founder/Team Lead</label>
+        <input type="text" id="founder" placeholder="Your name or team lead" required />
+
+        <!-- Submit Button -->
+        <button onclick="showPopup()" class="popup-button" type="submit">Submit Pitch</button>
+      </form>
+    </div>
+
+    <hr />
+
+    <h2 class="view-heading">Recently Submitted Pitches</h2>
+
+    <div class="pitch-list">
+      <!-- Pitch 1 -->
+      <div class="pitch-card">
+        <h3>AI Career Assistant</h3>
+        <p><strong>Domain:</strong> AI/ML</p>
+        <p>Helps students create tailored career paths using AI-driven personality and aptitude tests.</p>
+        <p><strong>By:</strong> Ishan Verma</p>
+      </div>
+
+      <!-- Pitch 2 -->
+      <div class="pitch-card">
+        <h3>EcoRide Share</h3>
+        <p><strong>Domain:</strong> Social Innovation</p>
+        <p>A ride-sharing app for campuses to reduce carbon emissions by carpooling efficiently.</p>
+        <p><strong>By:</strong> Sakshi & Team</p>
+      </div>
+    </div>
+    <div id="popup" class="popup">Your pitch is submitted</div>
+  </main>
+ <script src="/js/pop_up.js"></script> 
+</body>
+</html>

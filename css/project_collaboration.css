@@ -1,0 +1,163 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(to right, #0f0c29, #302b63, #24243e);
+  color: #f0f0f0;
+  min-height: 100vh;
+  padding-bottom: 50px;
+}
+
+
+header {
+  background: rgba(18, 18, 18, 0.95);
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+}
+
+.logo {
+  font-size: 28px;
+  color: #b14cf1;
+  font-weight: bold;
+  text-shadow: 0 0 10px #b14cf1;
+  letter-spacing: 1px;
+}
+
+nav a {
+  color: #f0f0f0;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 16px;
+  position: relative;
+  transition: color 0.3s;
+}
+
+nav a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: #b14cf1;
+  left: 0;
+  bottom: -4px;
+  transition: 0.4s ease;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+nav a:hover {
+  color: #b14cf1;
+}
+
+/* Main Container*/
+.container {
+  padding: 40px;
+  text-align: center;
+}
+
+.container h1 {
+  font-size: 36px;
+  margin-bottom: 30px;
+  color: #ffffff;
+  text-shadow: 0 0 5px rgba(177, 76, 241, 0.5);
+}
+
+.create-btn {
+  margin-bottom: 30px;
+}
+
+.create-project {
+  padding: 12px 25px;
+  background: #b14cf1;
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(177, 76, 241, 0.4);
+  transition: 0.3s;
+}
+
+.create-project:hover {
+  background: #8f38cb;
+  box-shadow: 0 6px 15px rgba(177, 76, 241, 0.6);
+}
+
+/*  Project Grid Styling */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.project-card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(177, 76, 241, 0.3);
+}
+
+.project-card h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.project-card p {
+  margin: 8px 0;
+  line-height: 1.5;
+  color: #ddd;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  border: none;
+  background: #b14cf1;
+  color: white;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #933ce0;
+}
+
+/* pop up */
+
+
+.popup {
+  position: fixed;
+  top: 20px; /* top-centered */
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #ffffff; /* white background */
+  color: #555555; /* grey text */
+  padding: 12px 20px;
+  width: 300px;
+  border: 1px solid #ccc;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  display: none;
+  z-index: 9999;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 500;
+}

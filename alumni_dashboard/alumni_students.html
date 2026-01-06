@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Students - Nexus</title>
+  <link rel="stylesheet" href="../css/alumni_students.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">NEXUS</div>
+    <nav>
+      <a href="alumni_dashboard.html">Home</a>
+      <a href="alumni_students.html">Students</a>
+      <a href="alumni_opportunity.html">Post Opportunity</a>
+      <a href="alumni_mentorship.html">Mentorship</a>
+      <a href="alumni_feedback.html">Feedback</a>
+    </nav>
+    <input type="text" class="search-bar" placeholder="Search students..." />
+  </header>
+
+  <main class="main-section">
+    <h1>Student Directory</h1>
+
+    <nav><div><a href="recent_offer.html"> <button>Check your recents offers </button><a></div></nav>
+
+    <div class="student-list">
+      <!-- Example Student Card -->
+      <div class="student-card">
+        <h3>Ayush Sharma</h3>
+        <p>Batch: 2024</p>
+        <p>College ID: T12345</p>
+        <p>Interest: Web Development</p>
+        <button onclick="showPopup()" class="popup-button" >Offer Mentorship</button>
+      </div>
+
+      <div class="student-card">
+        <h3>Anjali Verma</h3>
+        <p>Batch: 2025</p>
+        <p>College ID: T12901</p>
+        <p>Interest: Data Science</p>
+        <button onclick="showPopup()" class="popup-button" >Offer Mentorship</button>
+      </div>
+    </div>
+    <div id="popup" class="popup">Mentorship offered</div>
+  </main>
+  <script src="/js/pop_up.js"></script>
+</body>
+</html>
