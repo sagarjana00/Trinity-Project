@@ -1,6 +1,6 @@
 # Trinity project >> A user interactive student Alumni Network Platform called NEXUS
 
-Nexus is the official student-alumni platform of Haldia Institute of Technology, fostering a vibrant community through mentorship, collaboration, and shared opportunities. It connects students and alumni worldwide—building bridges across generations through events, guidance, and meaningful engagement.
+Nexus is the official student-alumni platform of Haldia Institute of Technology, fostering a vibrant community through mentorship, collaboration, and shared opportunities. It connects students and alumni worldwide—building bridges across generations through events, guidance, and meaningful engagement and also can have mentorship from industry proffessionals and can join in live industry level project with them.
 
 ---
 ## 🚀 Features
